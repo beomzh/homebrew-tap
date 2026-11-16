@@ -1,6 +1,6 @@
 cask "polymac" do
-  version "1.0.0"
-  sha256 "a636d2459a59a82833b283a79f1166de7b3da17fd3a02b1b8cde45b78b6f4bcc"
+  version "1.1.0"
+  sha256 "169f5e79e985151f186d15de0075276c800e10602c11a2b62aef438ef6c78157"
 
   url "https://github.com/beomzh/PolyMac/releases/download/v#{version}/PolyMac-#{version}.zip"
   name "PolyMac"
